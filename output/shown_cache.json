@@ -1,34 +1,14 @@
 {
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
+    "ts": "2026-12-04T07:39:07.489246+00:00",
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/offshore/offshore-support-maintenance": {
     "ts": "2026-12-02T01:47:33.102352+00:00",
     "type": "other"
   },
-  "https://www.bairdmaritime.com/offshore/vessel-reviews": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://gcaptain.com/four-more-ships-attacked-as-iran-widens-hormuz-crackdown-to-tugboats/": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://gcaptain.com/grounded-bulk-carrier-miro-g-successfully-refloated-off-french-beach/": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "highlight"
-  },
-  "https://maritime-executive.com/article/judge-denies-release-of-tanker-as-owners-seek-to-limit-liabilities": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
   "https://www.oedigital.com/news/544578-oil-falls-as-supply-glut-concerns-overshadow-hormuz-shipping-risks": {
     "ts": "2026-11-27T07:41:28.525374+00:00",
-    "type": "highlight"
-  },
-  "https://petronoticias.com.br/a-justica-do-regime-iraniano-defendido-por-lula-determina-que-cantora-que-apareceu-em-live-sem-hijab-levasse-74-chibatadas-em-publico/": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
     "type": "highlight"
   },
   "https://maritime-executive.com/article/sri-lanka-provides-port-of-refuge-to-cargo-ship-with-flooded-engine-room": {
@@ -51,66 +31,6 @@
     "ts": "2026-11-27T07:41:28.525374+00:00",
     "type": "other"
   },
-  "https://splash247.com/abu-dhabi-restricts-tanker-movements-amid-mounting-gulf-security-concerns/": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "highlight"
-  },
-  "https://www.bairdmaritime.com/shipping/ports/hai-phong-container-terminal-groundbreaking": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "highlight"
-  },
-  "https://www.hellenicshippingnews.com/diana-shipping-inc-reports-third-quarter-net-loss-on-transaction-related-costs/": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "highlight"
-  },
-  "https://www.guiamaritimo.com.br/noticias/maritimo/manaus-encontro-nacional-sobre-descarbonizacao-e-sustentabilidade-no-setor-portuario": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.guiamaritimo.com.br/noticias/logistica/allog-transporte-aereo-exportacao-frutas-brasileiras": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/fearnleys-week-48-2026/": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://splash247.com/exxonmobil-eyes-2bn-savings-from-repeat-fpso-design-in-guyana/": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/544577-windcat-expands-offshore-fleet-with-second-damen-multi-purpose-vessel": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/544576-nextgeo-gets-12-7m-offshore-survey-job-for-spain-france-hydrogen-link": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/diana-shipping-loss-genco-charge": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/shipping/boxships/maersk-orders-dual-fuel-containerships": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.marinelink.com/news/maersk-orders-ultralarge-dualfuel-544574": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/saipem-wins-aramco-offshore-contracts": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.marineinsight.com/shipping-corporation-of-india-tenders-22-ships/?utm_source=rss&utm_medium=rss&utm_campaign=shipping-corporation-of-india-tenders-22-ships": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
-  "https://www.marineinsight.com/iran-blacklists-26-tugboats-strait-of-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=iran-blacklists-26-tugboats-strait-of-hormuz": {
-    "ts": "2026-11-26T07:42:09.986877+00:00",
-    "type": "other"
-  },
   "https://petronoticias.com.br/raio-atinge-a-plataforma-p-77-gera-principio-de-incendio-e-paralisa-a-producao/": {
     "ts": "2026-11-27T20:56:14.057666+00:00",
     "type": "highlight"
@@ -123,64 +43,20 @@
     "ts": "2026-11-27T07:41:28.525374+00:00",
     "type": "highlight"
   },
-  "https://www.guiamaritimo.com.br/noticias/portos/porto-suape-biobunker-b30-transpetro": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
-  "https://petronoticias.com.br/o-rio-de-janeiro-esta-sediando-a-assembleia-geral-que-marca-o-xvii-congresso-internacional-de-portos-de-lingua-portuguesa/": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
-  "https://petronoticias.com.br/a-expansao-das-vendas-do-etanol-de-milho-abre-uma-nova-frente-logistica-para-rumo-transportar-o-produto-do-mato-grosso-ao-porto-de-santos/": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
-  "https://g1.globo.com/guia/guia-rj/noticia/2026/11/26/natal-maravilha-regiao-do-porto-do-rio-ganhara-decoracao-feira-de-artesanato-e-samba-em-dezembro.ghtml": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
   "https://www.tecnologistica.com.br/noticias/geral/22164/porto-de-santos-restabelece-sistema-de-agendamento-de-caminhoes-apos-ataque-cibernetico/": {
     "ts": "2026-11-28T07:09:01.926689+00:00",
-    "type": "other"
-  },
-  "https://petronoticias.com.br/modec-conclui-integracao-do-casco-do-fpso-orca-antes-do-prazo/": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
     "type": "other"
   },
   "https://gcaptain.com/crew-member-dies-after-diesel-tanker-capsizes-off-ibiza-no-pollution-so-far/": {
     "ts": "2026-11-28T07:09:01.926689+00:00",
     "type": "other"
   },
-  "https://www.marineinsight.com/atlantic-asphalt-tanker-arrest-judge-new-orleans/?utm_source=rss&utm_medium=rss&utm_campaign=atlantic-asphalt-tanker-arrest-judge-new-orleans": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
   "https://www.tecnologistica.com.br/noticias/transporte-rodoviario/22161/pagamento-do-frete-rodoviario-ganha-prazo-maximo-de-30-dias/": {
     "ts": "2026-11-28T07:09:01.926689+00:00",
     "type": "other"
   },
-  "https://splash247.com/bimco-puts-ship-to-ship-transfer-costs-on-charterers/": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/adnoc-logistics-services-reports-crew-member-death-after-attack/": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
   "https://www.bairdmaritime.com/shipping/dry-cargo/pcc-pctc/lian-rong-car-carrier-delivery": {
     "ts": "2026-11-28T07:09:01.926689+00:00",
-    "type": "other"
-  },
-  "https://splash247.com/stealthgas-boosts-forward-cover-with-seven-fixtures/": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
-  "https://maritime-executive.com/article/gibson-tanker-day-rates-for-hormuz-transits-remain-above-1-million": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/top-ships-inc-announces-increase-in-shareholding-of-pistiolis-family-to-61-3-via-conversion-of-series-g-preferred-shares/": {
-    "ts": "2026-11-26T21:13:09.316368+00:00",
     "type": "other"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/11/26/fogos-de-artificio-explodem-incendio-em-casa-na-zona-norte-do-rio.ghtml": {
@@ -660,7 +536,7 @@
     "type": "other"
   },
   "https://www.marineinsight.com/indian-seafarers-safe-drone-attack-tanker-mt-leader-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=indian-seafarers-safe-drone-attack-tanker-mt-leader-hormuz": {
-    "ts": "2026-12-03T06:43:34.508170+00:00",
+    "ts": "2026-12-04T07:39:07.489246+00:00",
     "type": "other"
   },
   "https://maritime-executive.com/article/turkey-responds-as-russian-tanker-and-ukrainian-grain-ship-ground": {
@@ -705,6 +581,82 @@
   },
   "https://www.bairdmaritime.com/offshore/renewables/offshore-wind/germany-opens-one-time-exit-door-for-pressured-offshore-wind-developers": {
     "ts": "2026-12-03T06:43:34.508170+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544760-petrobras-taps-tgs-for-4d-survey-at-b-zios-field": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "highlight"
+  },
+  "https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "highlight"
+  },
+  "https://maritime-executive.com/article/bulgaria-rescues-two-crew-from-grounded-wreck-of-sanctioned-tanker": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "highlight"
+  },
+  "https://www.tecnologistica.com.br/noticias/sustentabilidade/22183/portos-do-parana-conquista-selo-pro-clima-bronze-por-avancos-na-descarbonizacao/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://gcaptain.com/gulf-oil-exports-edge-down-in-november-as-ship-attacks-stay-near-record-high/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.tecnologistica.com.br/noticias/estrutura/22187/portosrio-investe-r-8-85-milhoes-em-truck-center-no-porto-de-itaguai/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.tecnologistica.com.br/noticias/estrutura/22189/porto-de-suape-recebe-nova-estrutura-de-armazenagem-com-investimento-de-r-5-milhoes/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/the-institute-of-chartered-shipbrokers-ics-greek-branch-world-in-flux-where-next-in-shipping/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/diana-shipping-inc-announces-time-charter-contract-for-m-v-newport-news-with-glencore/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://maritime-executive.com/article/iran-tells-imo-us-blockade-raises-risk-and-delays-pollution-response": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.infomoney.com.br/mundo/de-ormuz-a-huang-as-palavras-mais-mal-pronunciadas-de-um-ano-dificil/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/us-threatens-shipping-sanctions-global-544788": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544767-finder-energy-sanctions-574m-oil-development-offshore-timor-leste": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544762-deepocean-locks-in-multi-year-charter-for-hybrid-subsea-newbuild-with-purus": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/tanker-news-roundup-december-4-focus-on-asian-yards-ethane-and-lng-carrier-deliveries-bunker-ship-launch-and-more": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/paris-talks-target-shadow-fleet-as-russia-fast-tracks-reflagging/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/vattenfall-and-cip-greenlight-1gw-dutch-offshore-wind-farm/": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/russia-eases-ship-registration-rules-544784": {
+    "ts": "2026-12-04T07:39:07.489246+00:00",
     "type": "other"
   }
 }
