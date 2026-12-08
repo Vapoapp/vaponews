@@ -532,11 +532,11 @@
     "type": "other"
   },
   "https://www.tecnologistica.com.br/noticias/geral/22201/antaq-abre-consulta-publica-para-arrendamento-de-area-no-porto-do-rio-de-janeiro/": {
-    "ts": "2026-12-08T01:39:42.839559+00:00",
+    "ts": "2026-12-08T17:56:54.977006+00:00",
     "type": "highlight"
   },
   "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/": {
-    "ts": "2026-12-08T01:39:42.839559+00:00",
+    "ts": "2026-12-08T17:56:54.977006+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/uae-owns-one-of-the-worlds-biggest-fleets-as-hormuz-closure-redraws-global-shipping/": {
@@ -609,6 +609,82 @@
   },
   "https://www.bairdmaritime.com/offshore/column-the-twelve-days-of-christmas-2026-six-abused-journalists-five-extra-ades-rigs-and-four-new-wtivs-at-cadeler-part-one-of-two-offshore-accounts": {
     "ts": "2026-12-08T01:39:42.839559+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/petrobras-deploys-giant-new-fpso-at-buzios/": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "highlight"
+  },
+  "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "highlight"
+  },
+  "https://maritime-executive.com/article/turkish-ro-ro-hit-by-three-drones-off-the-coast-of-tuapse": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "highlight"
+  },
+  "https://www.tecnologistica.com.br/noticias/portos/22209/dp-world-mira-2-1-milhoes-de-teus-em-santos-e-avanca-para-virar-terminal-multiproposito/": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.tecnologistica.com.br/noticias/transporte-ferroviario/22210/moegao-do-porto-de-paranagua-realiza-primeiro-teste-de-circulacao-de-locomotiva/": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544863-eig-s-midocean-plays-down-santos-takeover-speculation": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544884-dof-group-awards-pipe-laying-support-vessel-contracts-to-petrobas": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544875-petrobras-books-seagems-jade-mpsv-for-subsea-campaign": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/lng-tanker-fire-strait-hormuz-projectile/?utm_source=rss&utm_medium=rss&utm_campaign=lng-tanker-fire-strait-hormuz-projectile": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/oil-slips-for-4th-straight-session-as-resilient-gulf-exports-weigh/": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://maritime-executive.com/article/lng-carrier-burns-in-strait-of-hormuz": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/india-permits-state-refiners-to-charter-china-linked-tankers-relaxing-curbs-imposed-after-border-clash": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/tufton-locks-in-bumper-rates-across-tanker-and-bulker-fleet/": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/renewables/offshore-wind/feature-why-germany-is-offering-developers-a-one-time-window-to-return-offshore-wind-sites": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/ibaizabal-tankers-integrates-wayfinder-544887": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/china-offshore-wind-capacity-tops-51-gw/?utm_source=rss&utm_medium=rss&utm_campaign=china-offshore-wind-capacity-tops-51-gw": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/james-fisher-final-sealife-tanker": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/dalian-cosco-product-tanker-construction": {
+    "ts": "2026-12-08T17:56:54.977006+00:00",
     "type": "other"
   }
 }
