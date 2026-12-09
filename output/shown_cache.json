@@ -552,11 +552,11 @@
     "type": "highlight"
   },
   "https://www.tecnologistica.com.br/noticias/portos/22209/dp-world-mira-2-1-milhoes-de-teus-em-santos-e-avanca-para-virar-terminal-multiproposito/": {
-    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "ts": "2026-12-09T20:19:49.910387+00:00",
     "type": "other"
   },
   "https://www.tecnologistica.com.br/noticias/transporte-ferroviario/22210/moegao-do-porto-de-paranagua-realiza-primeiro-teste-de-circulacao-de-locomotiva/": {
-    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "ts": "2026-12-09T20:19:49.910387+00:00",
     "type": "other"
   },
   "https://www.oedigital.com/news/544863-eig-s-midocean-plays-down-santos-takeover-speculation": {
@@ -568,11 +568,11 @@
     "type": "other"
   },
   "https://www.oedigital.com/news/544875-petrobras-books-seagems-jade-mpsv-for-subsea-campaign": {
-    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "ts": "2026-12-09T20:19:49.910387+00:00",
     "type": "other"
   },
   "https://www.marineinsight.com/lng-tanker-fire-strait-hormuz-projectile/?utm_source=rss&utm_medium=rss&utm_campaign=lng-tanker-fire-strait-hormuz-projectile": {
-    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "ts": "2026-12-09T20:19:49.910387+00:00",
     "type": "other"
   },
   "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html": {
@@ -624,7 +624,7 @@
     "type": "highlight"
   },
   "https://maritime-executive.com/editorials/can-the-russians-remain-eyeless-in-the-mediterranean": {
-    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "ts": "2026-12-09T20:19:49.910387+00:00",
     "type": "highlight"
   },
   "https://petronoticias.com.br/epe-avalia-custos-de-producao-do-saf-no-brasil-e-identifica-precos-ate-37-vezes-superiores-ao-qav-fossil/": {
@@ -673,6 +673,70 @@
   },
   "https://www.oedigital.com/news/544878-island-offshore-s-hybrid-construction-vessel-begins-sea-trials-video": {
     "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/camorim-e-grupo-tome-iniciam-construcao-de-super-cabrea-com-capacidade-de-icamento-de-750-toneladas/": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "highlight"
+  },
+  "https://gcaptain.com/centcom-says-4500-ships-have-transited-hormuz-under-u-s-military-protection/": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "highlight"
+  },
+  "https://www.marineinsight.com/ransomware-attacks-shipping-ports-shipyards-surge/?utm_source=rss&utm_medium=rss&utm_campaign=ransomware-attacks-shipping-ports-shipyards-surge": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "highlight"
+  },
+  "https://petronoticias.com.br/modec-e-a-cosco-celebram-20-anos-de-parceria-adotando-novas-tecnologias-nas-construcoes-de-navios-e-plataformas/": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/a-russia-lancou-no-mar-mais-um-navio-nuclear-quebra-gelo-para-vencer-as-dificuldades-de-navegacao-no-oceano-artico/": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/a-diamante-energia-tem-um-otimo-ano-em-2026-e-espera-expandir-sua-atuacao-em-2027-abracando-forte-as-alternativas-nucleares-no-brasil/": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544921-slb-s-electric-reservoir-control-tech-makes-subsea-debut-off-brazil": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://gcaptain.com/ntsb-zeroes-in-on-steering-gear-component-in-mississippi-river-cruise-ship-collision/": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544919-apache-offshore-workers-secure-pay-deal-after-north-sea-strikes": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/enquest-and-ithaca-under-fire-over-north-sea-well-decom-failures/": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/weekly-tanker-time-charter-estimates-december-9-2026/": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/tanker-owners-invest-profits-iran-544932": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://maritime-executive.com/article/ransomware-attacks-on-ships-soar-as-cyber-threat-goes-from-it-to-ops": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/accordia-shipping-launches-roro-service-544926": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/boxships/cosco-shipping-pride-methanol-naming": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/ibaizabal-tankers-puts-wayfinder-in-masters-hands-across-entire-suezmax-fleet/": {
+    "ts": "2026-12-09T20:19:49.910387+00:00",
     "type": "other"
   }
 }
