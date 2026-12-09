@@ -1,86 +1,14 @@
 {
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction": {
-    "ts": "2026-12-08T01:39:42.839559+00:00",
+    "ts": "2026-12-09T03:33:44.092809+00:00",
     "type": "highlight"
-  },
-  "https://www.bairdmaritime.com/offshore/offshore-support-maintenance": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://maritime-executive.com/article/tanker-damaged-in-2025-by-ukraine-grounds-during-storm-off-bulgaria": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/01/mulher-morre-ao-cair-de-janela-durante-incendio-em-duque-de-caxias.ghtml": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "highlight"
-  },
-  "https://gcaptain.com/capsized-tanker-carrying-7000-tonnes-of-diesel-nears-spanish-port-under-tow/": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "highlight"
-  },
-  "https://www.marinelink.com/news/global-shipping-carbon-price-deal-544632": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "highlight"
-  },
-  "https://petronoticias.com.br/o-descomissionamento-das-plataformas-e-o-crescimento-desse-mercado-no-brasil-sera-tema-de-encontro-em-campos-dos-goytacazes/": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/544621-midocean-energy-seeks-to-raise-santos-stake-to-9-99": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
   },
   "https://petronoticias.com.br/transocean-conclui-aquisicao-da-valaris-e-forma-empresa-de-perfuracao-offshore-avaliada-em-us-165-bilhoes/": {
     "ts": "2026-12-03T06:43:34.508170+00:00",
     "type": "other"
   },
-  "https://www.oedigital.com/news/544622-saipem-subsea7-merger-clears-australian-regulatory-hurdle": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://www.tecnologistica.com.br/noticias/sustentabilidade/22176/super-terminais-conquista-nivel-maximo-de-certificacao-em-descarbonizacao-portuaria/": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://g1.globo.com/jornal-nacional/noticia/2026/12/01/etiquetas-trocadas-e-malas-recheadas-de-cocaina-esquema-de-trafico-internacional-e-descoberto-no-aeroporto-de-fortaleza.ghtml": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/shipping/ports/petrobras-unit-eyes-fuel-terminal-in-farming-state-and-vlcc-purchases": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/shipping/tankers/nyk-bulkship-methanol-carrier-charter": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://maritime-executive.com/article/report-zombie-tankers-are-avoiding-detection-in-port-state-inspections": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/a-greek-gamble-launched-koreas-shipbuilding-rise-athens-envoy-now-hopes-seoul-bets-on-his-nations-maritime-revival/": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/shipping/tankers/tanker-with-russian-diesel-leaves-us-coast-after-drifting-for-three-weeks": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
   "https://www.marineinsight.com/russian-cargo-ship-baltic-leader-presumed-sunk-egypt-baltic-leader-armed-attack/?utm_source=rss&utm_medium=rss&utm_campaign=russian-cargo-ship-baltic-leader-presumed-sunk-egypt-baltic-leader-armed-attack": {
     "ts": "2026-12-03T06:43:34.508170+00:00",
-    "type": "other"
-  },
-  "https://www.marineinsight.com/chabahar-jask-explosions-unconfirmed-us-airstrikes-chabahar-port-explosions-us-a/?utm_source=rss&utm_medium=rss&utm_campaign=chabahar-jask-explosions-unconfirmed-us-airstrikes-chabahar-port-explosions-us-a": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/engine-east-of-suez-bunker-fuel-availability-outlook-212/": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
-    "type": "other"
-  },
-  "https://www.marinelink.com/news/russian-diesel-tanker-drifts-away-us-east-544652": {
-    "ts": "2026-12-02T01:47:33.102352+00:00",
     "type": "other"
   },
   "https://petronoticias.com.br/a-siatt-lancou-com-o-sucesso-o-missil-contra-navios-mansup-er-em-uma-apesentacao-para-poucos/": {
@@ -532,7 +460,7 @@
     "type": "other"
   },
   "https://www.tecnologistica.com.br/noticias/geral/22201/antaq-abre-consulta-publica-para-arrendamento-de-area-no-porto-do-rio-de-janeiro/": {
-    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "ts": "2026-12-09T03:33:44.092809+00:00",
     "type": "highlight"
   },
   "https://gcaptain.com/lng-tanker-ablaze-after-projectile-strike-in-strait-of-hormuz/": {
@@ -564,7 +492,7 @@
     "type": "other"
   },
   "https://www.marineinsight.com/tanker-naval-mine-fire-strait-of-hormuz-iran/?utm_source=rss&utm_medium=rss&utm_campaign=tanker-naval-mine-fire-strait-of-hormuz-iran": {
-    "ts": "2026-12-08T01:39:42.839559+00:00",
+    "ts": "2026-12-09T03:33:44.092809+00:00",
     "type": "other"
   },
   "https://www.oedigital.com/news/544831-oil-climbs-nearly-2-as-tanker-attacks-fuel-supply-fears": {
@@ -592,7 +520,7 @@
     "type": "other"
   },
   "https://www.marineinsight.com/tanker-hit-unknown-projectile-khor-fakkan-uae/?utm_source=rss&utm_medium=rss&utm_campaign=tanker-hit-unknown-projectile-khor-fakkan-uae": {
-    "ts": "2026-12-08T01:39:42.839559+00:00",
+    "ts": "2026-12-09T03:33:44.092809+00:00",
     "type": "other"
   },
   "https://maritime-executive.com/article/hms-prince-of-wales-sailed-through-houthi-drone-attack": {
@@ -612,11 +540,11 @@
     "type": "other"
   },
   "https://splash247.com/petrobras-deploys-giant-new-fpso-at-buzios/": {
-    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "ts": "2026-12-09T03:33:44.092809+00:00",
     "type": "highlight"
   },
   "https://gcaptain.com/qatari-lng-tanker-attack-threatens-recovery-in-exports/": {
-    "ts": "2026-12-08T17:56:54.977006+00:00",
+    "ts": "2026-12-09T03:33:44.092809+00:00",
     "type": "highlight"
   },
   "https://maritime-executive.com/article/turkish-ro-ro-hit-by-three-drones-off-the-coast-of-tuapse": {
@@ -685,6 +613,66 @@
   },
   "https://www.bairdmaritime.com/shipping/tankers/dalian-cosco-product-tanker-construction": {
     "ts": "2026-12-08T17:56:54.977006+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/oeg-prorroga-contrato-para-locacao-de-mais-de-450-equipamentos-offshore-no-brasil/": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "highlight"
+  },
+  "https://gcaptain.com/261812-2/": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "highlight"
+  },
+  "https://maritime-executive.com/editorials/can-the-russians-remain-eyeless-in-the-mediterranean": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "highlight"
+  },
+  "https://petronoticias.com.br/epe-avalia-custos-de-producao-do-saf-no-brasil-e-identifica-precos-ate-37-vezes-superiores-ao-qav-fossil/": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/dof-conquista-novos-contratos-com-a-petrobras-e-eleva-sua-carteira-de-pedidos-a-volume-recorde/": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/dof-seals-four-year-petrobras-deals-for-pipelay-trio/": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://maritime-executive.com/editorials/the-oil-spill-nobody-owned": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://www.tecnologistica.com.br/noticias/portos/22204/porto-do-itaqui-ma-amplia-capacidade-em-8-milhoes-de-toneladas-com-novo-berco/": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/capital-maritime-finance-corp-announces-the-acquisition-of-three-containership-newbuildings-each-with-ten-year-time-charters/": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/beyond-filing-exemption-shipping-act-544899": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/diana-shipping-inc-announces-direct-continuation-of-time-charter-contract-for-m-v-dsi-aquarius-with-bunge/": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/tanker-news-roundup-december-9-uk-dual-fuel-newbuild-turkish-chemical-carrier-launch-and-more": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544889-guyana-expects-1-4-million-bpd-output-by-end-of-2027": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/island-evolution-hybrid-sea-trials": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/544878-island-offshore-s-hybrid-construction-vessel-begins-sea-trials-video": {
+    "ts": "2026-12-09T03:33:44.092809+00:00",
     "type": "other"
   }
 }
