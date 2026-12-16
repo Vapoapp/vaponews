@@ -476,7 +476,7 @@
     "type": "other"
   },
   "https://maritime-executive.com/article/product-tanker-burns-after-suspected-drone-boat-attack-in-strait-of-hormuz": {
-    "ts": "2026-12-15T09:51:08.867383+00:00",
+    "ts": "2026-12-16T16:55:14.899006+00:00",
     "type": "other"
   },
   "https://gcaptain.com/stena-immaculate-crew-receives-imo-bravery-honor-for-response-to-tanker-inferno/": {
@@ -520,11 +520,11 @@
     "type": "other"
   },
   "https://petronoticias.com.br/marinha-do-brasil-incorpora-navio-multiproposito-oiapoque-a-sua-frota/": {
-    "ts": "2026-12-16T05:45:45.318678+00:00",
+    "ts": "2026-12-16T16:55:14.899006+00:00",
     "type": "highlight"
   },
   "https://www.marinelog.com/news/american-heritage-wreck-to-be-removed-from-new-orleans-in-sections/": {
-    "ts": "2026-12-16T05:45:45.318678+00:00",
+    "ts": "2026-12-16T16:55:14.899006+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/selfless-acts-of-courage-honoured-at-imo-bravery-awards/": {
@@ -597,6 +597,78 @@
   },
   "https://splash247.com/eidesvik-bolsters-offshore-wind-backlog/": {
     "ts": "2026-12-16T05:45:45.318678+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/tsa-holding-planeja-expandir-instalacoes-em-sao-goncalo-e-ampliar-atendimento-ao-setor-maritimo/": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "highlight"
+  },
+  "https://www.oedigital.com/news/545121-bourbon-expands-fleet-with-four-psvs-reactivates-six-more-vessels": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "highlight"
+  },
+  "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "highlight"
+  },
+  "https://petronoticias.com.br/o-ira-volta-a-ameacar-atacar-as-bases-dos-estados-unidos-e-os-vizinhos-do-estreito-de-ormuz-se-o-bloqueio-naval-nao-for-suspenso/": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/splash-crew-latest-the-men-who-survived-this-burning-tanker-only-to-be-robbed-at-sea/": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://gcaptain.com/us-and-mideast-oil-states-discuss-unlocking-sanctioned-tankers/": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545126-ember-completes-800m-takeover-of-ashtead-technology": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545124-c-kore-names-new-managing-director-to-drive-global-growth": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://maritime-executive.com/article/irgc-pushes-myths-about-mines-in-the-strait-of-hormuz": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.tecnologistica.com.br/noticias/transporte-maritimo/22240/portocel-estabelece-novo-recorde-mundial-com-embarque-de-41-2-mil-toneladas-de-celulose-em-24-horas/": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/sanmar-delivers-two-newbuild-tugs-545132": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/mepc-85-adopts-ballast-water-amendments-and-sets-a-timetable-for-shipowners/": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/paratus-taps-former-edda-wind-executive-for-top-job/": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/imo-chief-china-to-contribute-to-global-autonomous-shipping-rules/": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/nyk-car-bulk-carriers-support-testing-545130": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/renewables/offshore-wind/orsted-dadu-1-offshore-wind": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/renewables/offshore-wind/vestas-rules-out-design-defect-in-dutch-offshore-wind-turbine-blade-failure": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/exploration-development/oil-discovered-at-southern-vietnam-offshore-basin": {
+    "ts": "2026-12-16T16:55:14.899006+00:00",
     "type": "other"
   }
 }
