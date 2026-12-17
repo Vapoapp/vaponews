@@ -444,11 +444,11 @@
     "type": "other"
   },
   "https://petronoticias.com.br/marinha-do-brasil-incorpora-navio-multiproposito-oiapoque-a-sua-frota/": {
-    "ts": "2026-12-16T23:53:37.906432+00:00",
+    "ts": "2026-12-17T05:19:15.376629+00:00",
     "type": "highlight"
   },
   "https://www.marinelog.com/news/american-heritage-wreck-to-be-removed-from-new-orleans-in-sections/": {
-    "ts": "2026-12-16T23:53:37.906432+00:00",
+    "ts": "2026-12-17T05:19:15.376629+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/selfless-acts-of-courage-honoured-at-imo-bravery-awards/": {
@@ -524,15 +524,15 @@
     "type": "other"
   },
   "https://petronoticias.com.br/tsa-holding-planeja-expandir-instalacoes-em-sao-goncalo-e-ampliar-atendimento-ao-setor-maritimo/": {
-    "ts": "2026-12-16T23:53:37.906432+00:00",
+    "ts": "2026-12-17T05:19:15.376629+00:00",
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545121-bourbon-expands-fleet-with-four-psvs-reactivates-six-more-vessels": {
-    "ts": "2026-12-16T23:53:37.906432+00:00",
+    "ts": "2026-12-17T05:19:15.376629+00:00",
     "type": "highlight"
   },
   "https://www.nytimes.com/2026/12/16/business/iran-war-strait-hormuz-ship-sailors-dead.html": {
-    "ts": "2026-12-16T23:53:37.906432+00:00",
+    "ts": "2026-12-17T05:19:15.376629+00:00",
     "type": "highlight"
   },
   "https://petronoticias.com.br/o-ira-volta-a-ameacar-atacar-as-bases-dos-estados-unidos-e-os-vizinhos-do-estreito-de-ormuz-se-o-bloqueio-naval-nao-for-suspenso/": {
@@ -596,15 +596,15 @@
     "type": "other"
   },
   "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks": {
-    "ts": "2026-12-16T23:53:37.906432+00:00",
+    "ts": "2026-12-17T05:19:15.376629+00:00",
     "type": "highlight"
   },
   "https://petronoticias.com.br/onesubsea-conquista-sexto-contrato-consecutivo-de-umbilicais-com-a-exxonmobil-na-guiana/": {
-    "ts": "2026-12-16T23:53:37.906432+00:00",
+    "ts": "2026-12-17T05:19:15.376629+00:00",
     "type": "highlight"
   },
   "https://www.marineinsight.com/rs-atlantico-dnv-silent-e-quiet-notations/?utm_source=rss&utm_medium=rss&utm_campaign=rs-atlantico-dnv-silent-e-quiet-notations": {
-    "ts": "2026-12-16T23:53:37.906432+00:00",
+    "ts": "2026-12-17T05:19:15.376629+00:00",
     "type": "highlight"
   },
   "https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143": {
@@ -653,6 +653,58 @@
   },
   "https://www.bairdmaritime.com/offshore/refining-processing/offshore-processing-storage": {
     "ts": "2026-12-16T23:53:37.906432+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/oil-prices-rise-surprise-us-crude-draw-545144": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "highlight"
+  },
+  "https://www.bairdmaritime.com/offshore/exploration-development/offshore-decommissioning/harriet-alpha-platform-decommissioning": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "highlight"
+  },
+  "https://www.hellenicshippingnews.com/baltic-dry-index-falls-for-5th-day/": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "highlight"
+  },
+  "https://maritime-executive.com/article/tanker-sinks-after-attack-in-the-red-sea": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/exploration-development/offshore-decommissioning": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/offshore-support-maintenance": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://gcaptain.com/u-s-army-puts-autonomous-shipping-to-the-test-with-real-cargo/": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/ports/bremerhaven-terminal-upgrade-clears-approvals": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://www.marinelog.com/news/first-ammonia-fueled-pacific-voyage-with-me-lgia-delivers-positive-operating-experience/": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/when-is-burning-more-fuel-the-smart-call-uni-tankers-case-study/": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545123-masirah-oil-starts-up-new-well-off-oman-as-drilling-continues": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545120-valeura-brings-three-new-oil-wells-online-offshore-thailand": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/gas/hanwha-ocean-medium-gas-carriers": {
+    "ts": "2026-12-17T05:19:15.376629+00:00",
     "type": "other"
   }
 }
