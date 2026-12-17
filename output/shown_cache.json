@@ -448,7 +448,7 @@
     "type": "highlight"
   },
   "https://www.marinelog.com/news/american-heritage-wreck-to-be-removed-from-new-orleans-in-sections/": {
-    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "ts": "2026-12-17T12:42:01.735077+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/selfless-acts-of-courage-honoured-at-imo-bravery-awards/": {
@@ -456,7 +456,7 @@
     "type": "highlight"
   },
   "https://www.tecnologistica.com.br/noticias/certificacao/22233/portos-do-parana-recebe-recomendacao-para-certificacoes-iso-9001-14001-e-45001/": {
-    "ts": "2026-12-16T05:45:45.318678+00:00",
+    "ts": "2026-12-17T12:42:01.735077+00:00",
     "type": "other"
   },
   "https://maritime-executive.com/article/tanker-bringing-russian-diesel-to-usa-ends-up-in-brazil": {
@@ -524,7 +524,7 @@
     "type": "other"
   },
   "https://petronoticias.com.br/tsa-holding-planeja-expandir-instalacoes-em-sao-goncalo-e-ampliar-atendimento-ao-setor-maritimo/": {
-    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "ts": "2026-12-17T12:42:01.735077+00:00",
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545121-bourbon-expands-fleet-with-four-psvs-reactivates-six-more-vessels": {
@@ -596,11 +596,11 @@
     "type": "other"
   },
   "https://maritime-executive.com/article/tankers-struck-off-iraq-and-near-hormuz-as-iran-accelerates-attacks": {
-    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "ts": "2026-12-17T12:42:01.735077+00:00",
     "type": "highlight"
   },
   "https://petronoticias.com.br/onesubsea-conquista-sexto-contrato-consecutivo-de-umbilicais-com-a-exxonmobil-na-guiana/": {
-    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "ts": "2026-12-17T12:42:01.735077+00:00",
     "type": "highlight"
   },
   "https://www.marineinsight.com/rs-atlantico-dnv-silent-e-quiet-notations/?utm_source=rss&utm_medium=rss&utm_campaign=rs-atlantico-dnv-silent-e-quiet-notations": {
@@ -656,11 +656,11 @@
     "type": "other"
   },
   "https://www.marinelink.com/news/oil-prices-rise-surprise-us-crude-draw-545144": {
-    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "ts": "2026-12-17T12:42:01.735077+00:00",
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-decommissioning/harriet-alpha-platform-decommissioning": {
-    "ts": "2026-12-17T05:19:15.376629+00:00",
+    "ts": "2026-12-17T12:42:01.735077+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/baltic-dry-index-falls-for-5th-day/": {
@@ -705,6 +705,62 @@
   },
   "https://www.bairdmaritime.com/shipping/tankers/gas/hanwha-ocean-medium-gas-carriers": {
     "ts": "2026-12-17T05:19:15.376629+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/iran-claims-two-tankers-hit-mines-545163": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "highlight"
+  },
+  "https://www.oedigital.com/news/545164-four-decades-after-installation-mcdermott-returns-to-remove-harriet-alpha-platform": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "highlight"
+  },
+  "https://splash247.com/eu-demands-safe-black-sea-shipping/": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "highlight"
+  },
+  "https://www.oedigital.com/news/545155-santos-partners-greenlight-13-85b-papua-lng-project": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://www.tecnologistica.com.br/noticias/infraestrutura/22249/novo-porto-seco-de-foz-do-iguacu-tera-capacidade-para-receber-2-mil-caminhoes-por-dia/": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545154-has-the-oil-industry-found-a-way-around-the-hormuz-crisis": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/drones-hit-oil-tankers-basra-port/?utm_source=rss&utm_medium=rss&utm_campaign=drones-hit-oil-tankers-basra-port": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/oil-tanker-sinks-off-djibouti/?utm_source=rss&utm_medium=rss&utm_campaign=oil-tanker-sinks-off-djibouti": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://maritime-executive.com/article/slow-going-for-russia-s-last-westbound-convoy-of-the-year-on-arctic-route": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/georgia-ports-orders-four-more-ship-to-shore-cranes-for-ocean-terminal/": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/opinion-has-the-oil-industry-moved-past-its-reliance-on-the-strait-of-hormuz": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/ports/improved-hormuz-supply-lifts-uaes-fujairah-bunker-sales-for-third-straight-month": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/an-even-broader-course-portfolio-for-bimco-training-in-2027/": {
+    "ts": "2026-12-17T12:42:01.735077+00:00",
     "type": "other"
   }
 }
