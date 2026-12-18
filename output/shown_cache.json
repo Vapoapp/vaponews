@@ -528,7 +528,7 @@
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-decommissioning/harriet-alpha-platform-decommissioning": {
-    "ts": "2026-12-18T12:18:54.832255+00:00",
+    "ts": "2026-12-18T21:45:16.041477+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/baltic-dry-index-falls-for-5th-day/": {
@@ -600,7 +600,7 @@
     "type": "other"
   },
   "https://www.marineinsight.com/drones-hit-oil-tankers-basra-port/?utm_source=rss&utm_medium=rss&utm_campaign=drones-hit-oil-tankers-basra-port": {
-    "ts": "2026-12-17T12:42:01.735077+00:00",
+    "ts": "2026-12-18T21:45:16.041477+00:00",
     "type": "other"
   },
   "https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/": {
@@ -632,7 +632,7 @@
     "type": "other"
   },
   "https://maritime-executive.com/editorials/op-ed-are-we-becoming-accustomed-to-the-deaths-of-civilian-seafarers": {
-    "ts": "2026-12-18T12:18:54.832255+00:00",
+    "ts": "2026-12-18T21:45:16.041477+00:00",
     "type": "highlight"
   },
   "https://gcaptain.com/india-joins-search-for-missing-crew-after-tanker-lilac-attack-off-djibouti/": {
@@ -640,7 +640,7 @@
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545175-wrist-offshore-opens-new-rio-de-janeiro-facility": {
-    "ts": "2026-12-18T12:18:54.832255+00:00",
+    "ts": "2026-12-18T21:45:16.041477+00:00",
     "type": "highlight"
   },
   "https://petronoticias.com.br/empresas-dos-setores-de-portos-navegacao-e-aeroportuario-investiram-r-21-em-acoes-ambientais-e-sociais-que-beneficiam-45-milhoes-de-pessoas/": {
@@ -752,15 +752,15 @@
     "type": "other"
   },
   "https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/": {
-    "ts": "2026-12-18T12:18:54.832255+00:00",
+    "ts": "2026-12-18T21:45:16.041477+00:00",
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545202-oil-prices-ease-after-sharp-gains-on-middle-east-supply-fears": {
-    "ts": "2026-12-18T12:18:54.832255+00:00",
+    "ts": "2026-12-18T21:45:16.041477+00:00",
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/shipping/ports/cma-cgm-port-of-los-angeles-unveil-1b-container-terminal-expansion": {
-    "ts": "2026-12-18T12:18:54.832255+00:00",
+    "ts": "2026-12-18T21:45:16.041477+00:00",
     "type": "highlight"
   },
   "https://www.guiamaritimo.com.br/noticias/portos/porto-santos-regulamenta-abastecimento-navios-etanol": {
@@ -805,6 +805,62 @@
   },
   "https://www.bairdmaritime.com/offshore/renewables/offshore-wind/pge-signs-preliminary-deal-to-sell-half-of-polish-offshore-wind-farm-to-ocean-winds": {
     "ts": "2026-12-18T12:18:54.832255+00:00",
+    "type": "other"
+  },
+  "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/18/falou-para-mim-que-lembrou-do-acidente-diz-tia-de-menino-atingido-por-galho-de-arvore.ghtml": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "highlight"
+  },
+  "https://maritime-executive.com/article/tanker-anchored-off-romania-is-struck-by-drone": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "highlight"
+  },
+  "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "highlight"
+  },
+  "https://agencia.petrobras.com.br/w/regionais/embarca%C3%A7%C3%A3o-contratada-pela-petrobras-em-navegantes-%C3%A9-lan%C3%A7ada-na-%C3%A1gua": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/seagems-fecha-contrato-de-us-427-milhoes-com-a-petrobras-para-servicos-submarinos-no-brasil/": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/barril-do-brent-volta-a-superar-us-90-apos-novos-ataques-a-petroleiros-no-estreito-de-ormuz/": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/a-estrategia-de-usar-a-propria-logistica-maritima-esta-reforcando-a-competitividade-da-braskem-em-um-momento-delicado-da-economia/": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://g1.globo.com/economia/noticia/2026/12/18/governo-confirma-salario-minimo-de-r-1743-a-partir-de-janeiro-decreto-deve-sair-antes-do-natal.ghtml": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/iran-hits-oil-tankers-24-hours/?utm_source=rss&utm_medium=rss&utm_campaign=iran-hits-oil-tankers-24-hours": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/bw-lpg-limited-announces-acquisition-of-gas-gabriela/": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/germany-threatens-shadow-fleet-boardings/": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/boxships/wan-hai-orders-six-feeders": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/drilling-production/equinor-advances-wisting-oilfield-project-with-fpso-concept": {
+    "ts": "2026-12-18T21:45:16.041477+00:00",
     "type": "other"
   }
 }
