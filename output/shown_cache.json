@@ -372,7 +372,7 @@
     "type": "other"
   },
   "https://www.bairdmaritime.com/offshore/offshore-support-maintenance": {
-    "ts": "2026-12-19T16:48:04.880838+00:00",
+    "ts": "2026-12-21T04:52:42.297231+00:00",
     "type": "other"
   },
   "https://gcaptain.com/u-s-army-puts-autonomous-shipping-to-the-test-with-real-cargo/": {
@@ -732,7 +732,7 @@
     "type": "other"
   },
   "https://www.marineinsight.com/23-seafarers-rescued-oil-tanker-fire-indian-ocean/?utm_source=rss&utm_medium=rss&utm_campaign=23-seafarers-rescued-oil-tanker-fire-indian-ocean": {
-    "ts": "2026-12-20T21:19:22.784798+00:00",
+    "ts": "2026-12-21T04:52:42.297231+00:00",
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545220-orsted-divests-50-stake-in-baltica-wind-farm-to-pge": {
@@ -772,11 +772,11 @@
     "type": "other"
   },
   "https://www.bairdmaritime.com/offshore/exploration-development": {
-    "ts": "2026-12-19T16:48:04.880838+00:00",
+    "ts": "2026-12-21T04:52:42.297231+00:00",
     "type": "other"
   },
   "https://gcaptain.com/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers/": {
-    "ts": "2026-12-20T21:19:22.784798+00:00",
+    "ts": "2026-12-21T04:52:42.297231+00:00",
     "type": "highlight"
   },
   "https://www.infomoney.com.br/mundo/presidente-da-romenia-condena-ataques-russos-a-navios-mercantes-no-mar-negro/": {
@@ -808,7 +808,7 @@
     "type": "highlight"
   },
   "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/": {
-    "ts": "2026-12-20T21:19:22.784798+00:00",
+    "ts": "2026-12-21T04:52:42.297231+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/saudi-gas-facility-hit-as-escalating-houthi-attacks-threaten-gulf-energy-trade/": {
@@ -816,11 +816,11 @@
     "type": "highlight"
   },
   "https://maritime-executive.com/article/taic-oversight-failures-and-vessel-limitations-behind-nz-barge-grounding": {
-    "ts": "2026-12-20T21:19:22.784798+00:00",
+    "ts": "2026-12-21T04:52:42.297231+00:00",
     "type": "highlight"
   },
   "https://www.infomoney.com.br/mundo/dois-petroleiros-sao-atingidos-por-drone-em-portos-no-iraque/": {
-    "ts": "2026-12-20T21:19:22.784798+00:00",
+    "ts": "2026-12-21T04:52:42.297231+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/le-havre-hosts-first-lng-bunkering-of-a-container-ship/": {
@@ -837,6 +837,34 @@
   },
   "https://maritime-executive.com/editorials/the-eca-map-keeps-getting-bigger-enforcement-has-to-keep-up": {
     "ts": "2026-12-20T21:19:22.784798+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/are-we-becoming-accustomed-to-the-deaths-of-civilian-seafarers/": {
+    "ts": "2026-12-21T04:52:42.297231+00:00",
+    "type": "highlight"
+  },
+  "https://g1.globo.com/fantastico/noticia/2026/12/20/lojistas-da-25-de-marco-tentam-se-reerguer-apos-incendio-que-levou-mais-de-90-horas-para-ser-apagado.ghtml": {
+    "ts": "2026-12-21T04:52:42.297231+00:00",
+    "type": "highlight"
+  },
+  "https://maritime-executive.com/editorials/future-opportunity-for-eastern-canadian-shipbuilders": {
+    "ts": "2026-12-21T04:52:42.297231+00:00",
+    "type": "highlight"
+  },
+  "https://www.hellenicshippingnews.com/iran-says-two-more-tankers-hit-hormuz-mines-houthis-threaten-saudi-red-sea-ports/": {
+    "ts": "2026-12-21T04:52:42.297231+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/strait-shooter-ii-cairns-delivery": {
+    "ts": "2026-12-21T04:52:42.297231+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/cosco-moves-to-pool-multipurpose-fleets/": {
+    "ts": "2026-12-21T04:52:42.297231+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/ernst-russ-triples-bulker-fleet-with-cargill-backed-double/": {
+    "ts": "2026-12-21T04:52:42.297231+00:00",
     "type": "other"
   }
 }
