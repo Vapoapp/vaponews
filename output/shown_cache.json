@@ -1,6 +1,6 @@
 {
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction": {
-    "ts": "2026-12-16T23:53:37.906432+00:00",
+    "ts": "2026-12-22T00:15:36.178273+00:00",
     "type": "highlight"
   },
   "https://www.rigzone.com/news/wire/qatar_lng_tanker_damaged_after_hormuz_strike-15-dec-2026-185312-article/": {
@@ -768,7 +768,7 @@
     "type": "highlight"
   },
   "https://www.infomoney.com.br/mundo/dois-petroleiros-sao-atingidos-por-drone-em-portos-no-iraque/": {
-    "ts": "2026-12-21T14:42:42.368298+00:00",
+    "ts": "2026-12-22T00:15:36.178273+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/le-havre-hosts-first-lng-bunkering-of-a-container-ship/": {
@@ -820,7 +820,7 @@
     "type": "highlight"
   },
   "https://maritime-executive.com/article/good-samaritans-rescue-23-from-burning-product-tanker-in-bay-of-bengal": {
-    "ts": "2026-12-21T14:42:42.368298+00:00",
+    "ts": "2026-12-22T00:15:36.178273+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/container-ships-return-to-the-suez-now-using-it-as-often-as-the-cape/": {
@@ -885,6 +885,78 @@
   },
   "https://www.rigzone.com/news/analysts_introduce_new_metric_to_assess_oil_fundamentals-21-dec-2026-185361-article/": {
     "ts": "2026-12-21T14:42:42.368298+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/javier-milei-mostra-conhecer-tema-nuclear-e-privatiza-a-construcao-de-um-proximo-reator-smr-e-deixa-o-brasil-de-lula-em-segundo-plano/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "highlight"
+  },
+  "https://www.tecnologistica.com.br/noticias/transporte-maritimo/22264/braskem-amplia-controle-sobre-logistica-maritima-com-frota-propria-de-navios/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "highlight"
+  },
+  "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "highlight"
+  },
+  "https://petronoticias.com.br/ministerio-de-minas-e-energia-encaminha-regulamentacao-das-eolicas-offshore-a-casa-civil/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.tecnologistica.com.br/noticias/transporte-maritimo/22260/movimentacao-de-conteineres-na-cabotagem-cresce-3-no-terceiro-trimestre-de-2026/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://maritime-executive.com/article/russian-med-cargo-fleet-now-cruising-the-indian-ocean": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://gcaptain.com/all-23-crew-rescued-from-burning-tanker-in-indian-ocean/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/dynarep-shipping-consultants-appointed-exclusive-representative-of-ocean-groups-harbour-towing-services-in-british-columbia-for-greece-and-cyprus/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/suezmaxes-take-centre-stage-in-greek-tanker-investment-as-atlantic-freight-rates-surge/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.marinelog.com/news/weathernews-teams-up-with-veracity-on-emissions-reporting-compliance/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/saudi-crude-oil-exports-bounce-back-sharply-in-october": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545255-taqa-awards-dof-decommissioning-contract-in-the-uk-north-sea": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545245-carpentaria-marine-expands-fleet-with-new-offshore-support-vessel": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/tight-tanker-supply-lifts-december-freight-rates-for-russian-crude-to-india": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage/": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/aikido-floating-wind-data-center-norway/?utm_source=rss&utm_medium=rss&utm_campaign=aikido-floating-wind-data-center-norway": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545241-japan-s-toda-joins-pentland-floating-wind-project-as-hexicon-exits": {
+    "ts": "2026-12-22T00:15:36.178273+00:00",
     "type": "other"
   }
 }
