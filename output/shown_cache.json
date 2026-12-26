@@ -11,10 +11,6 @@
     "ts": "2026-12-19T16:48:04.880838+00:00",
     "type": "highlight"
   },
-  "https://www.oedigital.com/news/545175-wrist-offshore-opens-new-rio-de-janeiro-facility": {
-    "ts": "2026-12-19T11:44:24.250741+00:00",
-    "type": "highlight"
-  },
   "https://gcaptain.com/american-heritage-crew-member-sues-her-employer-after-new-orleans-tanker-collision/": {
     "ts": "2026-12-19T16:48:04.880838+00:00",
     "type": "highlight"
@@ -22,14 +18,6 @@
   "https://www.oedigital.com/news/545194-dof-group-awarded-offshore-installation-vessel-contract": {
     "ts": "2026-12-19T21:02:06.904191+00:00",
     "type": "highlight"
-  },
-  "https://www.bairdmaritime.com/offshore/exploration-development/offshore-exploration/uruguays-state-energy-firm-plans-appeal-after-court-suspends-offshore-oil-exploration": {
-    "ts": "2026-12-19T11:44:24.250741+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/offshore/exploration-development/offshore-exploration": {
-    "ts": "2026-12-19T11:44:24.250741+00:00",
-    "type": "other"
   },
   "https://www.bairdmaritime.com/shipping/tankers/gas/eu-sanctions-ex-mol-carriers": {
     "ts": "2026-12-19T21:02:06.904191+00:00",
@@ -139,16 +127,8 @@
     "ts": "2026-12-20T11:51:45.255127+00:00",
     "type": "other"
   },
-  "https://www.hellenicshippingnews.com/tanker-market-down-in-november/": {
-    "ts": "2026-12-19T11:44:24.250741+00:00",
-    "type": "other"
-  },
   "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/baltic-dry-bulk-index-continues-losing-streak-for-second-straight-week": {
     "ts": "2026-12-20T11:51:45.255127+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/malaysias-misc-confirms-lowered-buyout-offer-for-yinson-holdings": {
-    "ts": "2026-12-19T11:44:24.250741+00:00",
     "type": "other"
   },
   "https://www.infomoney.com.br/mundo/numero-de-mortos-sobe-para-50-na-explosao-em-uma-mina-na-india/": {
@@ -824,7 +804,7 @@
     "type": "other"
   },
   "https://splash247.com/yinson-adds-fourth-brazilian-fpso-project-with-3-6bn-win/": {
-    "ts": "2026-12-26T05:18:21.936447+00:00",
+    "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/baloes-sao-flagrados-no-ceu-do-rio.ghtml": {
@@ -832,7 +812,7 @@
     "type": "highlight"
   },
   "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated": {
-    "ts": "2026-12-26T05:18:21.936447+00:00",
+    "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
   },
   "https://maritime-executive.com/article/removal-of-diesel-cargo-from-capsized-tanker-med-emre-completed": {
@@ -876,11 +856,11 @@
     "type": "other"
   },
   "https://maritime-executive.com/article/india-releases-captain-and-chief-engineer-of-msc-elsa-3": {
-    "ts": "2026-12-25T13:24:16.360356+00:00",
+    "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
   },
   "https://splash247.com/saipem-and-subsea-7-backers-extend-merger-pact-into-2027/": {
-    "ts": "2026-12-25T22:38:42.206694+00:00",
+    "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
   },
   "https://www.marineinsight.com/desh-mahima-rescues-ken-g-crew-gulf-oman/?utm_source=rss&utm_medium=rss&utm_campaign=desh-mahima-rescues-ken-g-crew-gulf-oman": {
@@ -908,7 +888,7 @@
     "type": "other"
   },
   "https://www.oedigital.com/news/545355-petrobras-s-next-rig-round-what-the-numbers-say-about-2027": {
-    "ts": "2026-12-26T05:18:21.936447+00:00",
+    "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/25/rio-enfrenta-calor-extremo-apos-trimestre-mais-chuvoso-dos-ultimos-29-anos-atendimentos-medicos-aumentam-31percent.ghtml": {
@@ -936,7 +916,7 @@
     "type": "highlight"
   },
   "https://www.infomoney.com.br/mundo/ira-classifica-marinha-australiana-como-organizacao-terrorista-em-medida-reciproca/": {
-    "ts": "2026-12-26T05:18:21.936447+00:00",
+    "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/25/bh-tem-natal-mais-quente-dos-ultimos-11-anos-em-2026-com-temperatura-de-349c.ghtml": {
@@ -948,7 +928,7 @@
     "type": "other"
   },
   "https://www.marinelink.com/news/south-korea-battles-oil-spill-two-tankers-545350": {
-    "ts": "2026-12-26T05:18:21.936447+00:00",
+    "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/26/video-mostra-lar-de-idosos-apos-incendio-que-deixou-mortos-no-litoral-norte-de-sc.ghtml": {
@@ -956,11 +936,31 @@
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545353-eig-s-midocean-takes-bigger-slice-of-australia-s-gorgon-lng-project": {
-    "ts": "2026-12-26T05:18:21.936447+00:00",
+    "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
   },
   "https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/": {
     "ts": "2026-12-26T05:18:21.936447+00:00",
+    "type": "other"
+  },
+  "https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-em-casa-de-repouso-deixa-mortos-em-porto-belo-santa-catarina/": {
+    "ts": "2026-12-26T12:42:43.960417+00:00",
+    "type": "highlight"
+  },
+  "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/26/vizinho-salva-idosas-incendio-sc.ghtml": {
+    "ts": "2026-12-26T12:42:43.960417+00:00",
+    "type": "highlight"
+  },
+  "https://www.marineinsight.com/iraq-700-million-damage-tanker-attacks/?utm_source=rss&utm_medium=rss&utm_campaign=iraq-700-million-damage-tanker-attacks": {
+    "ts": "2026-12-26T12:42:43.960417+00:00",
+    "type": "highlight"
+  },
+  "https://petronoticias.com.br/a-empresa-chinesa-xcmg-lancou-no-brasil-mais-duas-escaveiras-de-ultima-geracao-para-todo-tipo-de-servico-de-engenharia/": {
+    "ts": "2026-12-26T12:42:43.960417+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/med-emre-diesel-removed-cartagena/?utm_source=rss&utm_medium=rss&utm_campaign=med-emre-diesel-removed-cartagena": {
+    "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "other"
   }
 }
