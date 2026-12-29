@@ -1,19 +1,11 @@
 {
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction": {
-    "ts": "2026-12-26T05:18:21.936447+00:00",
+    "ts": "2026-12-29T01:38:31.792593+00:00",
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/offshore/offshore-support-maintenance": {
     "ts": "2026-12-25T22:38:42.206694+00:00",
     "type": "other"
-  },
-  "https://www.infomoney.com.br/mundo/dois-petroleiros-sao-atingidos-por-drone-em-portos-no-iraque/": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "highlight"
-  },
-  "https://maritime-executive.com/article/good-samaritans-rescue-23-from-burning-product-tanker-in-bay-of-bengal": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "highlight"
   },
   "https://www.bairdmaritime.com/offshore/vessel-reviews": {
     "ts": "2026-12-26T05:18:21.936447+00:00",
@@ -31,64 +23,12 @@
     "ts": "2026-12-22T13:45:01.440690+00:00",
     "type": "highlight"
   },
-  "https://petronoticias.com.br/ministerio-de-minas-e-energia-encaminha-regulamentacao-das-eolicas-offshore-a-casa-civil/": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
   "https://www.tecnologistica.com.br/noticias/transporte-maritimo/22260/movimentacao-de-conteineres-na-cabotagem-cresce-3-no-terceiro-trimestre-de-2026/": {
     "ts": "2026-12-23T05:30:35.818947+00:00",
     "type": "other"
   },
-  "https://maritime-executive.com/article/russian-med-cargo-fleet-now-cruising-the-indian-ocean": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://gcaptain.com/all-23-crew-rescued-from-burning-tanker-in-indian-ocean/": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/dynarep-shipping-consultants-appointed-exclusive-representative-of-ocean-groups-harbour-towing-services-in-british-columbia-for-greece-and-cyprus/": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/suezmaxes-take-centre-stage-in-greek-tanker-investment-as-atlantic-freight-rates-surge/": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
   "https://www.marinelog.com/news/weathernews-teams-up-with-veracity-on-emissions-reporting-compliance/": {
     "ts": "2026-12-23T13:26:36.552610+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/shipping/tankers/saudi-crude-oil-exports-bounce-back-sharply-in-october": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/545255-taqa-awards-dof-decommissioning-contract-in-the-uk-north-sea": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://splash247.com/knutsen-nyk-sweetens-bid-to-take-knot-offshore-partners-private/": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/545245-carpentaria-marine-expands-fleet-with-new-offshore-support-vessel": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/shipping/tankers/tight-tanker-supply-lifts-december-freight-rates-for-russian-crude-to-india": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://splash247.com/great-eastern-back-in-the-market-for-mr-tonnage/": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://www.marineinsight.com/aikido-floating-wind-data-center-norway/?utm_source=rss&utm_medium=rss&utm_campaign=aikido-floating-wind-data-center-norway": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/545241-japan-s-toda-joins-pentland-floating-wind-project-as-hexicon-exits": {
-    "ts": "2026-12-22T00:15:36.178273+00:00",
     "type": "other"
   },
   "https://www.marineinsight.com/indian-seafarers-safe-tanker-attacks-iraq-red-sea/?utm_source=rss&utm_medium=rss&utm_campaign=indian-seafarers-safe-tanker-attacks-iraq-red-sea": {
@@ -732,11 +672,11 @@
     "type": "highlight"
   },
   "https://gcaptain.com/deadly-christmas-attacks-on-shipping-push-gulf-maritime-crisis-past-250-incidents/": {
-    "ts": "2026-12-28T15:59:21.516273+00:00",
+    "ts": "2026-12-29T01:38:31.792593+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/27/bombeiro-morto-em-incendio-no-meier-tentava-resgatar-suspeito-de-roubo-diz-subcomandante.ghtml": {
-    "ts": "2026-12-28T15:59:21.516273+00:00",
+    "ts": "2026-12-29T01:38:31.792593+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/27/bombeiros-tentam-retirar-corpo-de-colega-recem-formado-morto-em-incendio-no-rio.ghtml": {
@@ -756,7 +696,7 @@
     "type": "other"
   },
   "https://maritime-executive.com/article/the-baltic-express-makes-for-safety-in-vladivostok": {
-    "ts": "2026-12-27T22:00:00.982495+00:00",
+    "ts": "2026-12-29T01:38:31.792593+00:00",
     "type": "other"
   },
   "https://www.hellenicshippingnews.com/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says/": {
@@ -776,7 +716,7 @@
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/shipping/tankers/guangzhou-shipyard-lng-tanker-contract": {
-    "ts": "2026-12-28T15:59:21.516273+00:00",
+    "ts": "2026-12-29T01:38:31.792593+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/27/quem-eram-os-bombeiros-que-morreram-em-incendio-em-loja-no-meier-na-zona-norte-do-rio.ghtml": {
@@ -804,11 +744,11 @@
     "type": "other"
   },
   "https://petronoticias.com.br/governo-lula-sai-em-defesa-da-ditadura-sanguinaria-cubana-e-sabe-que-o-fim-dela-tambem-sera-a-morte-do-foro-de-sao-paulo/": {
-    "ts": "2026-12-28T15:59:21.516273+00:00",
+    "ts": "2026-12-29T01:38:31.792593+00:00",
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545358-petrovietnam-gas-breaks-ground-on-1-16b-lng-terminal": {
-    "ts": "2026-12-28T15:59:21.516273+00:00",
+    "ts": "2026-12-29T01:38:31.792593+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/oil-slips-as-global-surplus-fears-outweigh-renewed-middle-east-tensions/": {
@@ -873,6 +813,62 @@
   },
   "https://www.marinelink.com/news/tanker-struck-off-oman-crew-reported-safe-545360": {
     "ts": "2026-12-28T15:59:21.516273+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/a-galp-retoma-a-producao-do-fpso-bacalhau-que-estava-sem-operacao-desde-25-de-novembro/": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "highlight"
+  },
+  "https://www.hellenicshippingnews.com/middle-east-war-more-vessels-come-under-attack-in-the-persian-gulf/": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "highlight"
+  },
+  "https://maritime-executive.com/article/after-a-sudden-sinking-china-warns-of-risk-of-bulk-cargo-liquefaction": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "highlight"
+  },
+  "https://www.hellenicshippingnews.com/south-america-grain-freight-ends-the-year-well-above-expectations/": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/o-ditador-cubano-reaparece-e-informa-que-uma-pessoa-ficou-ferida-no-ataque-contra-a-fabrica-de-drones-e-misseis-no-estaleiro/": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://petronoticias.com.br/destruicao-da-fabrica-de-misseis-e-drones-da-ditadura-cubana-mostra-a-precisao-dos-cacas-f-35-que-entraram-e-sairam-de-havana-sem-ser-vistos/": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/dry-cargo/ro-ro/gnv-charters-lista-malta-route": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://gcaptain.com/trump-administration-cites-u-s-lng-export-security-in-justifying-cuba-strikes/": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/vessels-rigs/fposfpsos/equinor-bacalhau-oil-production-restart": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://www.infomoney.com.br/mundo/trump-diz-que-ataque-a-cuba-e-1a-fase-e-condiciona-proximos-passos-a-negociacoes/": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/dominican-republic-seizes-cuba-bound-diesel/?utm_source=rss&utm_medium=rss&utm_campaign=dominican-republic-seizes-cuba-bound-diesel": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/seagems-jade-brazil-subsea-award": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/seagems-jade-mpsv-m-subsea-campaign-545364": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545369-pttep-partners-move-ahead-with-five-offshore-developments-in-malaysia": {
+    "ts": "2026-12-29T01:38:31.792593+00:00",
     "type": "other"
   }
 }
