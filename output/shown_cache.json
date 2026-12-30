@@ -1,6 +1,6 @@
 {
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction": {
-    "ts": "2026-12-29T23:18:00.670855+00:00",
+    "ts": "2026-12-30T05:42:57.512836+00:00",
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/offshore/offshore-support-maintenance": {
@@ -15,33 +15,13 @@
     "ts": "2026-12-23T13:26:36.552610+00:00",
     "type": "highlight"
   },
-  "https://www.tecnologistica.com.br/noticias/transporte-maritimo/22260/movimentacao-de-conteineres-na-cabotagem-cresce-3-no-terceiro-trimestre-de-2026/": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "other"
-  },
   "https://www.marinelog.com/news/weathernews-teams-up-with-veracity-on-emissions-reporting-compliance/": {
     "ts": "2026-12-23T13:26:36.552610+00:00",
     "type": "other"
   },
-  "https://www.marineinsight.com/indian-seafarers-safe-tanker-attacks-iraq-red-sea/?utm_source=rss&utm_medium=rss&utm_campaign=indian-seafarers-safe-tanker-attacks-iraq-red-sea": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "highlight"
-  },
-  "https://petronoticias.com.br/abegas-comemora-crescimento-de-36-na-rede-de-gas-canalizado-no-brasil-em-2026-e-preve-que-expansao-continuara-nos-proximos-anos/": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "highlight"
-  },
-  "https://www.infomoney.com.br/mundo/sobe-para-20-numero-de-mortos-em-explosao-em-fabrica-de-explosivos-na-servia/": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "highlight"
-  },
   "https://www.marineinsight.com/strait-of-hormuz-record-weekly-ship-attacks/?utm_source=rss&utm_medium=rss&utm_campaign=strait-of-hormuz-record-weekly-ship-attacks": {
     "ts": "2026-12-23T22:43:31.491581+00:00",
     "type": "other"
-  },
-  "https://splash247.com/bw-offshore-buys-out-macquarie-in-barossa-fpso-deal/": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "highlight"
   },
   "https://gcaptain.com/lng-tanker-set-ablaze-as-fresh-attacks-rock-middle-east-shipping/": {
     "ts": "2026-12-23T13:26:36.552610+00:00",
@@ -55,10 +35,6 @@
     "ts": "2026-12-24T05:34:39.665673+00:00",
     "type": "other"
   },
-  "https://splash247.com/solstad-wraps-up-250m-financing-deal-covering-flagship-csv/": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "highlight"
-  },
   "https://www.bairdmaritime.com/shipping/tankers/oraflex-chemical-tanker-launch": {
     "ts": "2026-12-23T13:26:36.552610+00:00",
     "type": "highlight"
@@ -69,38 +45,6 @@
   },
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction/nct-offshore-vard-cable-layers": {
     "ts": "2026-12-24T05:34:39.665673+00:00",
-    "type": "other"
-  },
-  "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "other"
-  },
-  "https://maritime-executive.com/article/revised-bid-for-zim-is-not-getting-support-from-shipping-administration": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "other"
-  },
-  "https://www.marineinsight.com/413kg-cocaine-hidden-bulk-carrier-australia/?utm_source=rss&utm_medium=rss&utm_campaign=413kg-cocaine-hidden-bulk-carrier-australia": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/newbuilding-orders-remain-strong-as-dry-bulk-and-tanker-sp-markets-see-active-trading/": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/the-eu-delisted-11-shadow-fleet-tankers-yet-10-continue-exhibiting-shadow-fleet-behavior/": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "other"
-  },
-  "https://www.marinelink.com/news/maersk-container-ship-struck-debris-off-545287": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/545266-cip-buys-half-of-sse-s-1-4gw-scottish-offshore-wind-project": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/545261-norwegian-oil-and-gas-production-falls-below-expectations": {
-    "ts": "2026-12-23T05:30:35.818947+00:00",
     "type": "other"
   },
   "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/": {
@@ -716,7 +660,7 @@
     "type": "highlight"
   },
   "https://maritime-executive.com/article/after-a-sudden-sinking-china-warns-of-risk-of-bulk-cargo-liquefaction": {
-    "ts": "2026-12-29T14:47:03.385490+00:00",
+    "ts": "2026-12-30T05:42:57.512836+00:00",
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/south-america-grain-freight-ends-the-year-well-above-expectations/": {
@@ -768,7 +712,7 @@
     "type": "highlight"
   },
   "https://gcaptain.com/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria/": {
-    "ts": "2026-12-29T14:47:03.385490+00:00",
+    "ts": "2026-12-30T05:42:57.512836+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/ce/ceara/noticia/2026/12/29/insano-toboagua-acidente-justica.ghtml": {
@@ -828,15 +772,15 @@
     "type": "other"
   },
   "https://petronoticias.com.br/a-plataforma-p-82-ja-esta-no-campo-de-buzios-depois-de-uma-viagem-de-72-dias-desde-singapura/": {
-    "ts": "2026-12-29T23:18:00.670855+00:00",
+    "ts": "2026-12-30T05:42:57.512836+00:00",
     "type": "highlight"
   },
   "https://gcaptain.com/drone-attack-kills-indian-seafarer-in-strait-of-hormuz/": {
-    "ts": "2026-12-29T23:18:00.670855+00:00",
+    "ts": "2026-12-30T05:42:57.512836+00:00",
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/shipping/tankers/fresh-hormuz-tanker-attacks-fail-to-lift-oil-prices": {
-    "ts": "2026-12-29T23:18:00.670855+00:00",
+    "ts": "2026-12-30T05:42:57.512836+00:00",
     "type": "highlight"
   },
   "https://www.guiamaritimo.com.br/noticias/sustentabilidade/oceanpact-amplia-participacao-atmosmarine": {
@@ -889,6 +833,66 @@
   },
   "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html": {
     "ts": "2026-12-29T23:18:00.670855+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/oil-climbs-fresh-tanker-attacks-fuel-545378": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "highlight"
+  },
+  "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/29/praia-dos-ossos-conheca-local-de-acidente-com-lanchas-que-deixou-mortos-em-buzios.ghtml": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "highlight"
+  },
+  "https://www.infomoney.com.br/mundo/ameaca-de-bomba-faz-passageiros-sairem-de-aviao-em-aeroporto-de-nova-york-nos-eua/": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "highlight"
+  },
+  "https://petronoticias.com.br/a-incorporacao-da-atmosmarine-pela-oceanpact-vai-ampliar-os-negocios-da-companhia-atuando-em-setores-estrategicos-offshore/": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://maritime-executive.com/article/floating-crane-lifts-97-tonne-tunnel-boring-machine-from-baltic-seabed": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/who-surrenders-the-carbon-the-bimco-ets-allowances-clause-in-plain-english/": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/us-strikes-on-cuba-raise-risks-for-gulf-coast-energy-shipping/": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545383-bacalhau-fpso-resumes-oil-production-off-brazil-after-shutdown": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/boxships/kitiya-bhum-sea-trials": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545386-uae-subsea-firm-adds-multi-vessel-offshore-project-to-work-backlog": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/offshore/offshore-support-maintenance/cyan-sentinel-yuexin-dp2-order": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/aker-solutions-scores-equinor-platform-revamp-work/": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/53-iranian-oil-tankers-stranded-us-blockade/?utm_source=rss&utm_medium=rss&utm_campaign=53-iranian-oil-tankers-stranded-us-blockade": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/mt-sea-gull-9-auction-orissa-high-court/?utm_source=rss&utm_medium=rss&utm_campaign=mt-sea-gull-9-auction-orissa-high-court": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
+    "type": "other"
+  },
+  "https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/": {
+    "ts": "2026-12-30T05:42:57.512836+00:00",
     "type": "other"
   }
 }
