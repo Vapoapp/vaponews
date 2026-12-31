@@ -1,6 +1,6 @@
 {
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction": {
-    "ts": "2026-12-31T14:08:54.852554+00:00",
+    "ts": "2026-12-31T23:19:11.113033+00:00",
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/offshore/offshore-support-maintenance": {
@@ -14,10 +14,6 @@
   "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/": {
     "ts": "2026-12-25T05:21:34.950233+00:00",
     "type": "highlight"
-  },
-  "https://www.bairdmaritime.com/shipping/tankers/gas/posco-harbour-indonesia-gas-deal": {
-    "ts": "2026-12-24T22:37:52.790250+00:00",
-    "type": "other"
   },
   "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/": {
     "ts": "2026-12-25T13:24:16.360356+00:00",
@@ -115,16 +111,8 @@
     "ts": "2026-12-26T05:18:21.936447+00:00",
     "type": "other"
   },
-  "https://www.oedigital.com/news/545341-oceanalpha-s-l42-usv-advances-uncrewed-hydrographic-surveying-in-african-waters": {
-    "ts": "2026-12-24T22:37:52.790250+00:00",
-    "type": "other"
-  },
   "https://splash247.com/finder-hands-slb-onesubsea-full-timor-leste-contract/": {
     "ts": "2026-12-26T05:18:21.936447+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/mepc-85-are-maritime-climate-negotiations-back-to-square-one/": {
-    "ts": "2026-12-24T22:37:52.790250+00:00",
     "type": "other"
   },
   "https://www.marineinsight.com/mq-25a-stingray-first-ferry-flight-875-miles/?utm_source=rss&utm_medium=rss&utm_campaign=mq-25a-stingray-first-ferry-flight-875-miles": {
@@ -133,18 +121,6 @@
   },
   "https://www.oedigital.com/news/545331-woodside-to-sell-browse-gas-stake-to-abu-dhabi-s-xrg-for-up-to-400m": {
     "ts": "2026-12-26T05:18:21.936447+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/545339-perenco-secures-buyer-for-entire-gas-output-from-trinidad-s-offshore-field": {
-    "ts": "2026-12-24T22:37:52.790250+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/tanker-sp-activity-soars-in-2026-as-transaction-values-more-than-double/": {
-    "ts": "2026-12-24T22:37:52.790250+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/offshore/exploration-development/subsea-surveying/shearwater-seismic-vessel-sale": {
-    "ts": "2026-12-24T22:37:52.790250+00:00",
     "type": "other"
   },
   "https://www.bairdmaritime.com/shipping/tankers/gas/woodside-scarborough-first-lng-cargo": {
@@ -716,7 +692,7 @@
     "type": "highlight"
   },
   "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/": {
-    "ts": "2026-12-31T14:08:54.852554+00:00",
+    "ts": "2026-12-31T23:19:11.113033+00:00",
     "type": "highlight"
   },
   "https://www.tecnologistica.com.br/noticias/desempenho/22287/portos-do-parana-amplia-movimentacao-em-quase-40-e-soma-mais-de-r-7-bilhoes-em-investimentos-entre-2018-e-2025/": {
@@ -764,7 +740,7 @@
     "type": "other"
   },
   "https://www.bairdmaritime.com/offshore/column-its-a-wrap-for-2026-borr-drilling-and-the-vgroup-dolphin-drilling-bourbon-and-the-metals-company-to-close-the-year-part-two-of-two-offshore-accounts": {
-    "ts": "2026-12-30T13:55:05.828344+00:00",
+    "ts": "2026-12-31T23:19:11.113033+00:00",
     "type": "other"
   },
   "https://www.bairdmaritime.com/shipping/tankers/pha-rung-bs-kobe-launch": {
@@ -784,7 +760,7 @@
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/orca-ai-in-2026-scale-dual-use-and-new-capabilities/": {
-    "ts": "2026-12-31T14:08:54.852554+00:00",
+    "ts": "2026-12-31T23:19:11.113033+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/30/video-mostra-goleiro-diogenes-mergulhando-no-mar-com-colete-horas-antes-do-acidente.ghtml": {
@@ -900,11 +876,11 @@
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545425-petrobras-expands-jubarte-interest-off-brazil-as-argonauta-transaction-closes": {
-    "ts": "2026-12-31T14:08:54.852554+00:00",
+    "ts": "2026-12-31T23:19:11.113033+00:00",
     "type": "highlight"
   },
   "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/": {
-    "ts": "2026-12-31T14:08:54.852554+00:00",
+    "ts": "2026-12-31T23:19:11.113033+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/30/como-e-a-lancha-do-acidente-em-buzios.ghtml": {
@@ -941,6 +917,66 @@
   },
   "https://www.marinelink.com/news/armada-technologies-taking-friction-545433": {
     "ts": "2026-12-31T14:08:54.852554+00:00",
+    "type": "other"
+  },
+  "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/tragedia-em-buzios-depoimentos-testemunhas.ghtml": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "highlight"
+  },
+  "https://maritime-executive.com/article/suez-canal-to-increase-transit-surcharges-in-2027-as-ship-volumes-rise": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "highlight"
+  },
+  "https://www.oedigital.com/news/545436-offshore-energy-in-2027-turning-washington-s-progress-into-offshore-opportunity": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "highlight"
+  },
+  "https://www.guiamaritimo.com.br/noticias/portos/anderson-pomini-ministro-portos-aeroportos-2027": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/rio-registra-40c-no-ultimo-dia-de-2026.ghtml": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/31/barco-e-encontrado-virado-bombeiros-fazem-buscas.ghtml": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/31/porto-alegre-decreta-emergencia-temporal-reveillon.ghtml": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/gas/indias-top-lng-importer-renews-force-majeure-on-gas-supplies-as-shipping-disruption-persists": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/china-25-mw-offshore-wind-turbine/?utm_source=rss&utm_medium=rss&utm_campaign=china-25-mw-offshore-wind-turbine": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://www.oedigital.com/news/545426-subsea7-secures-another-year-of-offshore-work-at-black-sea-gas-field": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/tankers/antonello-chemical-tanker-review": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://maritime-executive.com/article/ukraine-continues-efforts-to-sell-ragtag-fleet-of-seized-ships": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/after-long-delays-israel-pushes-to-revive-south-asia-middle-east-europe-shipping-corridor-plan": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://www.marinelink.com/news/houthis-lay-naval-mines-southern-red-sea-545438": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://www.hellenicshippingnews.com/rising-caribbean-security-risks-could-drive-up-lng-shipping-costs-marinetraffic/": {
+    "ts": "2026-12-31T23:19:11.113033+00:00",
     "type": "other"
   }
 }
