@@ -1,46 +1,22 @@
 {
   "https://www.bairdmaritime.com/offshore/exploration-development/offshore-construction": {
-    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "highlight"
   },
   "https://www.bairdmaritime.com/offshore/offshore-support-maintenance": {
-    "ts": "2026-12-31T05:44:52.610527+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "other"
   },
   "https://www.bairdmaritime.com/offshore/vessel-reviews": {
     "ts": "2026-12-26T05:18:21.936447+00:00",
     "type": "other"
   },
-  "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "highlight"
-  },
   "https://gcaptain.com/mideast-lng-export-recovery-hinges-on-aging-and-vulnerable-fleet/": {
     "ts": "2026-12-25T13:24:16.360356+00:00",
     "type": "highlight"
   },
-  "https://www.bairdmaritime.com/shipping/boxships/zim-takeover-israel-fleet-risks": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "highlight"
-  },
-  "https://agencia.petrobras.com.br/w/negocio/petrobras-assina-contrato-para-constru%C3%A7%C3%A3o-de-fpso-destinado-%C3%A0-revitaliza%C3%A7%C3%A3o-de-albacora": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "other"
-  },
   "https://gcaptain.com/tanker-attacks-mount-off-iraq-as-gulf-shipping-faces-sustained-onslaught/": {
     "ts": "2026-12-25T13:24:16.360356+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/meg-vlccs-slide-to-pre-petroline-attack-levels-as-usg-mrs-hit-fresh-peaks/": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "other"
-  },
-  "https://www.marinelink.com/news/three-oil-tankers-struck-drones-near-545325": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "other"
-  },
-  "https://www.hellenicshippingnews.com/smart-ship-hub-on-its-way-to-touch-900-contracted-vessels-as-demand-grows-for-integrated-maritime-intelligence/": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
     "type": "other"
   },
   "https://petronoticias.com.br/petrobras-e-edf-power-solutions-firmam-acordo-para-construcao-de-usina-eolica-na-bahia/": {
@@ -99,10 +75,6 @@
     "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
   },
-  "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/24/baloes-sao-flagrados-no-ceu-do-rio.ghtml": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "highlight"
-  },
   "https://maritime-executive.com/article/seafarers-missing-and-injured-as-iranian-attacks-continue-unabated": {
     "ts": "2026-12-26T12:42:43.960417+00:00",
     "type": "highlight"
@@ -138,26 +110,6 @@
   "https://www.marineinsight.com/desh-mahima-rescues-ken-g-crew-gulf-oman/?utm_source=rss&utm_medium=rss&utm_campaign=desh-mahima-rescues-ken-g-crew-gulf-oman": {
     "ts": "2026-12-25T13:24:16.360356+00:00",
     "type": "highlight"
-  },
-  "https://www.bairdmaritime.com/shipping/tankers/column-growing-orderbooks-a-sign-of-dark-times-ahead-grey-power": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/545322-vaalco-energy-beats-expectations-with-new-baobab-offshore-oil-well": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/545338-inpex-to-deploy-cognite-s-ai-platform-at-ichthys-lng-project": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "other"
-  },
-  "https://www.oedigital.com/news/545330-us-eyes-45b-lng-sales-to-europe-as-russian-supply-ban-looms": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "other"
-  },
-  "https://www.bairdmaritime.com/shipping/tankers/gas/navigator-polaris-vessel-review": {
-    "ts": "2026-12-25T05:21:34.950233+00:00",
-    "type": "other"
   },
   "https://www.oedigital.com/news/545355-petrobras-s-next-rig-round-what-the-numbers-say-about-2027": {
     "ts": "2026-12-27T12:54:54.983842+00:00",
@@ -692,7 +644,7 @@
     "type": "highlight"
   },
   "https://gcaptain.com/iraq-tests-hormuz-bypass-with-second-oil-cargo-through-syria/": {
-    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "highlight"
   },
   "https://www.tecnologistica.com.br/noticias/desempenho/22287/portos-do-parana-amplia-movimentacao-em-quase-40-e-soma-mais-de-r-7-bilhoes-em-investimentos-entre-2018-e-2025/": {
@@ -760,7 +712,7 @@
     "type": "highlight"
   },
   "https://www.hellenicshippingnews.com/orca-ai-in-2026-scale-dual-use-and-new-capabilities/": {
-    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "highlight"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/30/video-mostra-goleiro-diogenes-mergulhando-no-mar-com-colete-horas-antes-do-acidente.ghtml": {
@@ -772,7 +724,7 @@
     "type": "other"
   },
   "https://petronoticias.com.br/anp-autoriza-petrobras-a-comercializar-bunker-com-ate-30-de-biodiesel/": {
-    "ts": "2026-12-30T23:26:26.196693+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "other"
   },
   "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/30/piloto-de-lancha-onda-estava-diogenes-e-a-familia-abandonou-passageiros-no-mar-para-salvar-a-propria-vida-diz-delegado.ghtml": {
@@ -780,7 +732,7 @@
     "type": "other"
   },
   "https://gcaptain.com/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks/": {
-    "ts": "2026-12-30T23:26:26.196693+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "other"
   },
   "https://maritime-executive.com/article/saudis-continue-to-focus-on-oil-targets-in-houthi-ports": {
@@ -792,7 +744,7 @@
     "type": "other"
   },
   "https://www.hellenicshippingnews.com/from-hormuz-to-houston-embedded-volatility-shapes-dirty-tanker-freight/": {
-    "ts": "2026-12-30T23:26:26.196693+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "other"
   },
   "https://www.infomoney.com.br/mundo/houthis-dizem-ter-atacado-usina-dois-portos-e-um-aeroporto-na-arabia-saudita/": {
@@ -804,7 +756,7 @@
     "type": "other"
   },
   "https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/": {
-    "ts": "2026-12-30T23:26:26.196693+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "other"
   },
   "https://www.marinelink.com/news/power-beneath-surface-evolution-subsea-545409": {
@@ -864,11 +816,11 @@
     "type": "other"
   },
   "https://www.marineinsight.com/russia-sanctioned-lng-tanker-winter-arctic-voyage/?utm_source=rss&utm_medium=rss&utm_campaign=russia-sanctioned-lng-tanker-winter-arctic-voyage": {
-    "ts": "2026-12-31T05:44:52.610527+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "other"
   },
   "https://splash247.com/cdb-leasing-puts-gaslog-lng-carrier-up-for-auction/": {
-    "ts": "2026-12-31T05:44:52.610527+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "other"
   },
   "https://www.marinelink.com/news/seven-tankers-catch-fire-striking-mines-545423": {
@@ -876,7 +828,7 @@
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545425-petrobras-expands-jubarte-interest-off-brazil-as-argonauta-transaction-closes": {
-    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "highlight"
   },
   "https://gcaptain.com/vehicle-carrier-ablaze-after-attack-off-uae-coast/": {
@@ -924,11 +876,11 @@
     "type": "highlight"
   },
   "https://maritime-executive.com/article/suez-canal-to-increase-transit-surcharges-in-2027-as-ship-volumes-rise": {
-    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "highlight"
   },
   "https://www.oedigital.com/news/545436-offshore-energy-in-2027-turning-washington-s-progress-into-offshore-opportunity": {
-    "ts": "2026-12-31T23:19:11.113033+00:00",
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "highlight"
   },
   "https://www.guiamaritimo.com.br/noticias/portos/anderson-pomini-ministro-portos-aeroportos-2027": {
@@ -977,6 +929,38 @@
   },
   "https://www.hellenicshippingnews.com/rising-caribbean-security-risks-could-drive-up-lng-shipping-costs-marinetraffic/": {
     "ts": "2026-12-31T23:19:11.113033+00:00",
+    "type": "other"
+  },
+  "https://g1.globo.com/economia/noticia/2027/01/01/salario-minimo-o-que-muda.ghtml": {
+    "ts": "2027-01-01T06:03:42.033967+00:00",
+    "type": "highlight"
+  },
+  "https://www.oedigital.com/news/545435-will-aet-innovator-be-a-new-economic-model-for-osvs": {
+    "ts": "2027-01-01T06:03:42.033967+00:00",
+    "type": "highlight"
+  },
+  "https://www.bairdmaritime.com/shipping/dry-cargo/bulkers/hantong-sdari-kamsarmax-bulk-carrier": {
+    "ts": "2027-01-01T06:03:42.033967+00:00",
+    "type": "highlight"
+  },
+  "https://maritime-executive.com/article/bulgaria-will-remove-derelict-tanker-after-chinese-owner-fails-to-act": {
+    "ts": "2027-01-01T06:03:42.033967+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/boxships/mawei-launches-electric-container-ship": {
+    "ts": "2027-01-01T06:03:42.033967+00:00",
+    "type": "other"
+  },
+  "https://www.bairdmaritime.com/shipping/ports/kai-tak-cruise-terminal-contract": {
+    "ts": "2027-01-01T06:03:42.033967+00:00",
+    "type": "other"
+  },
+  "https://www.rigzone.com/news/analysts_explain_oil_price_rebound-31-dec-2026-185443-article/": {
+    "ts": "2027-01-01T06:03:42.033967+00:00",
+    "type": "other"
+  },
+  "https://www.marineinsight.com/south-korea-cheonghae-unit-hormuz-expansion/?utm_source=rss&utm_medium=rss&utm_campaign=south-korea-cheonghae-unit-hormuz-expansion": {
+    "ts": "2027-01-01T06:03:42.033967+00:00",
     "type": "other"
   }
 }
